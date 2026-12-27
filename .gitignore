@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.stage-*/
+.jobs/
+.locks/
+*.dpapi
+channels.sqlite3*
+client_secret*.json
+
